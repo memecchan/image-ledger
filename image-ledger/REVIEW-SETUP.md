@@ -35,3 +35,5 @@ python -B review.py --db "$db" --project "$project" --allow-adopt
 - 画像はブラウザに外部送信せず、同じPCの台帳から表示します。原稿編集・候補削除・画像生成はできません。
 - `--allow-adopt` は作家の手動利用向けで、アカウント認証ではありません。同じPCで動く他のアプリへの権限分離が必要なら閲覧専用で使ってください。MCPに採用機能はありません。
 - iPadや他のPC、ホストされたSiteからはこのローカルURLを開けません。DBには原寸画像があるので、ポート転送・トンネル・Git・公開フォルダで共有しないでください。
+
+[Optional: export a native .clip on page confirmation](CLIP-SETUP.md) (local template and Pillow / NumPy required).

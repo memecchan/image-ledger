@@ -19,3 +19,5 @@ GitHubの **Code → Download ZIP** で、この配布版をまとめてダウ�
 - [現地AI向けの導入手順](image-ledger/AGENT-SETUP.md)
 
 プレビュー版。実作品のデータは含みません。生成サービスとの接続は、各環境のキューと画像の保存先に合わせて設定してください。
+
+[Optional: export a native .clip on page confirmation](image-ledger/CLIP-SETUP.md) (local template and Pillow / NumPy required).

@@ -101,3 +101,5 @@ receipts = [{id, format, width, height, sha256, bytes, seed?}, ...]
 Windowsの前身で使っていた `contest-original-archive/1` と `archive-observation.json` をそのまま読めます。旧記録の絶対パスやURLはたどらず、同じフォルダにある対応画像だけを照合します。取り込めるのは確認できる事実だけで、旧データの採用や生成完了レシートを推測しません。旧処理からは、コマ／生成／出力IDの分離、バイト列照合、採用と回収を別状態で扱う約束を継承しました。機種や作品に固定されたWindowsパス、画像、認証情報は入っていません。
 
 検証: `python -B -m unittest -v`。Windowsの実データでも原寸4枚の照合・登録と再投入0件を確認しました。実データと検証DBはこのリポジトリに含めません。デモと実検証は別です。
+
+[Optional: export a native .clip on page confirmation](CLIP-SETUP.md) (local template and Pillow / NumPy required).
